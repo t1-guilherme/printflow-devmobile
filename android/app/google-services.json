@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "535921262295",
+    "project_id": "printflow-34b5a",
+    "storage_bucket": "printflow-34b5a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:535921262295:android:4df592391c75cf2659fa92",
+        "android_client_info": {
+          "package_name": "com.app.printflow"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "535921262295-951dndnffb55ufppi0spelknlmqgkk91.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.printflow",
+            "certificate_hash": "76ff0d39f693b787e8a40367c4229294b1f17c31"
+          }
+        },
+        {
+          "client_id": "535921262295-p5rmsojd75oguuhaoufg3a1nkqr99ggh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQT86QwKQTLm4mTOWgjgpRcPrwSc-6mDU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "535921262295-p5rmsojd75oguuhaoufg3a1nkqr99ggh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
